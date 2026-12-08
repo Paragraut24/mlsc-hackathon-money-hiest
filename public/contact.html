@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#eee5ce" />
+    <meta
+      name="description"
+      content="Vault Protocol, a heist-themed student hackathon. Explore challenges, follow the timeline and register your crew."
+    />
+    <title>Contact us | Vault Protocol</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="pages.css" />
+    <script type="module" src="interactions.mjs"></script>
+  </head>
+  <body class="page-contact">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <a class="brand" href="index.html" aria-label="Vault Protocol home"
+        ><span class="bank-icon" aria-hidden="true"><i></i></span>VAULT PROTOCOL</a
+      ><button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="challenges.html">Challenges</a
+        ><a href="timeline.html">Timeline</a><a href="sponsors.html">Sponsors</a
+        ><a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+      <a class="register-top" href="register.html">Register crew</a>
+    </header>
+    <main id="main">
+      <div class="form-layout">
+        <section class="page-head">
+          <p class="kicker"><i></i>Organizer desk</p>
+          <h1>CONTACT US.</h1>
+          <p>
+            Send the organizers a question about participation, registration, or sponsoring the event.
+          </p>
+        </section>
+        <form method="post" action="/api/contact" class="paper-form" data-kind="contact">
+          <label
+            >Your name<input
+              name="name"
+              type="text"
+              maxlength="100"
+              autocomplete="name"
+              required /></label
+          ><label
+            >Contact email<input
+              name="email"
+              type="email"
+              maxlength="254"
+              autocomplete="email"
+              required /></label
+          ><label
+            >Topic<select name="topic" required>
+              <option value="">Choose an option</option>
+              <option value="Participation">Participation</option>
+              <option value="Registration">Registration</option>
+              <option value="Sponsorship">Sponsorship</option>
+              <option value="Other">Other</option>
+            </select></label
+          ><label>Message<textarea name="message" rows="5" maxlength="2000" required></textarea></label
+          ><button class="btn" type="submit">Send message</button>
+          <p class="feedback" role="status" aria-live="polite"></p>
+          <noscript>Enable JavaScript to submit this form.</noscript>
+        </form>
+      </div>
+    </main>
+    <footer>
+      <a class="brand" href="index.html">VAULT PROTOCOL</a><span>Student hackathon · 2027</span>
+      <div>
+        <a href="handbook.html">Crew handbook</a><a href="contact.html">Contact us</a
+        ><a href="register.html">Registration</a>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#25201b" />
+    <meta
+      name="description"
+      content="Vault Protocol, a heist-themed student hackathon. Explore challenges, follow the timeline and register your crew."
+    />
+    <title>Timeline | Vault Protocol</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="pages.css" />
+    <link rel="stylesheet" href="timeline.css?v=pinboard" />
+    <script type="module" src="interactions.mjs"></script>
+    <script type="module" src="timeline.mjs?v=pinboard"></script>
+  </head>
+  <body class="page-timeline">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <a class="brand" href="index.html" aria-label="Vault Protocol home"
+        ><span class="bank-icon" aria-hidden="true"><i></i></span>VAULT PROTOCOL</a
+      ><button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="challenges.html">Challenges</a
+        ><a href="timeline.html" aria-current="page">Timeline</a><a href="sponsors.html">Sponsors</a
+        ><a href="contact.html">Contact</a>
+      </nav>
+      <a class="register-top" href="register.html">Register crew</a>
+    </header>
+    <main id="main">
+      <section class="timeline-header">
+        <div>
+          <p class="kicker"><i></i>Proposed dates &nbsp; / &nbsp; 2027</p>
+          <h1>The heist plan.</h1>
+        </div>
+        <a class="under timeline-skip" href="#complete-plan">See the full schedule</a>
+      </section>
+      <div class="timeline">
+        <div class="board-stage">
+          <div class="lamp" aria-hidden="true"></div>
+          <div class="board-surface" role="group" aria-label="Milestone cards on the planning board">
+            <div class="evidence blueprint" aria-hidden="true">
+              <span>THE VAULT</span>
+              <div class="plan"><i></i><i></i><i></i><i></i></div>
+            </div>
+            <div class="evidence street-map" aria-hidden="true"><i></i><i></i><i></i></div>
+            <div class="evidence notebook" aria-hidden="true">
+              <span>CREW CHECKLIST</span>
+              <p>Pick a track<br />Assemble the crew<br />Prepare a demo</p>
+            </div>
+            <div class="evidence tape-note" aria-hidden="true">2–4<br />students</div>
+            <div class="evidence timetable" aria-hidden="true">
+              <span>TIMETABLE</span>
+              <div><b>01–14 FEB</b><i>Register</i></div>
+              <div><b>17 FEB</b><i>Round 1</i></div>
+              <div><b>24 FEB</b><i>Round 2</i></div>
+              <div><b>03 MAR</b><i>Finalists</i></div>
+              <div><b>07 MAR</b><i>Winners</i></div>
+            </div>
+            <div class="board-thread" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+            <a class="pin-card pin-1" href="#phase-1">
+              <img src="art/card-1.webp" alt="" width="512" height="512" />
+              <span class="card-date">Feb 1–14</span>
+              <strong>Registration</strong>
+            </a>
+            <a class="pin-card pin-2" href="#phase-2">
+              <img src="art/card-2.webp" alt="" width="512" height="512" />
+              <span class="card-date">Feb 17</span>
+              <strong>Round 1 participants</strong>
+            </a>
+            <a class="pin-card pin-3" href="#phase-3">
+              <img src="art/card-3.webp" alt="" width="512" height="512" />
+              <span class="card-date">Feb 24</span>
+              <strong>Round 2 qualifiers</strong>
+            </a>
+            <a class="pin-card pin-4" href="#phase-4">
+              <img src="art/card-4.webp" alt="" width="512" height="512" />
+              <span class="card-date">Mar 3</span>
+              <strong>Finalists</strong>
+            </a>
+            <a class="pin-card pin-5" href="#phase-5">
+              <img src="art/card-5.webp" alt="" width="512" height="512" />
+              <span class="card-date">Mar 7</span>
+              <strong>Winners</strong>
+            </a>
+          </div>
+          <div class="board-light" aria-hidden="true"></div>
+        </div>
+        <div class="timeline-notes">
+          <div class="timeline-intro" aria-hidden="true">
+            <span>Scroll to follow the thread</span>
+          </div>
+          <section id="phase-1" tabindex="-1" class="phase">
+            <p class="kicker"><i></i>Feb 1–14 &nbsp;/&nbsp; 2027</p>
+            <h2>Registration</h2>
+            <p>
+              Choose a challenge and register your crew of two to four students. One teammate serves as
+              the contact for the whole crew.
+            </p>
+          </section>
+          <section id="phase-2" tabindex="-1" class="phase">
+            <p class="kicker"><i></i>Feb 17 &nbsp;/&nbsp; 2027</p>
+            <h2>Round 1 participants</h2>
+            <p>
+              The first participant list is announced. Selected crews receive the build brief and
+              submission format.
+            </p>
+          </section>
+          <section id="phase-3" tabindex="-1" class="phase">
+            <p class="kicker"><i></i>Feb 24 &nbsp;/&nbsp; 2027</p>
+            <h2>Round 2 qualifiers</h2>
+            <p>
+              Qualifying teams move from concept to prototype and document the decisions behind their
+              build.
+            </p>
+          </section>
+          <section id="phase-4" tabindex="-1" class="phase">
+            <p class="kicker"><i></i>Mar 3 &nbsp;/&nbsp; 2027</p>
+            <h2>Finalists</h2>
+            <p>
+              The shortlisted crews prepare a working demo and explain how they evaluated their approach.
+            </p>
+          </section>
+          <section id="phase-5" tabindex="-1" class="phase">
+            <p class="kicker"><i></i>Mar 7 &nbsp;/&nbsp; 2027</p>
+            <h2>Winners</h2>
+            <p>
+              The judges reveal the winning builds. Cash awards and gift details will be confirmed by the
+              organizers.
+            </p>
+          </section>
+          <section id="complete-plan" tabindex="-1" class="phase overview">
+            <p class="kicker"><i></i>Feb 1 — Mar 7</p>
+            <h2>The complete plan</h2>
+            <p>Five milestones, from crew registration to the prize reveal.</p>
+            <a class="btn" href="challenges.html">Explore challenges</a>
+          </section>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <a class="brand" href="index.html">VAULT PROTOCOL</a><span>Student hackathon · 2027</span>
+      <div>
+        <a href="handbook.html">Crew handbook</a><a href="contact.html">Contact us</a
+        ><a href="register.html">Registration</a>
+      </div>
+    </footer>
+  </body>
+</html>

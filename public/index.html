@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#eee5ce" />
+    <meta
+      name="description"
+      content="Vault Protocol, a heist-themed student hackathon. Explore challenges, follow the timeline and register your crew."
+    />
+    <title>The heist begins | Vault Protocol</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="pages.css" />
+    <script type="module" src="interactions.mjs"></script>
+  </head>
+  <body class="page-index">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <a class="brand" href="index.html" aria-label="Vault Protocol home"
+        ><span class="bank-icon" aria-hidden="true"><i></i></span>VAULT PROTOCOL</a
+      ><button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a><a href="challenges.html">Challenges</a
+        ><a href="timeline.html">Timeline</a><a href="sponsors.html">Sponsors</a
+        ><a href="contact.html">Contact</a>
+      </nav>
+      <a class="register-top" href="register.html">Register crew</a>
+    </header>
+    <main id="main">
+      <div class="story">
+        <div aria-hidden="true" class="scene-start"></div>
+        <section class="hero" id="exterior">
+          <div class="hero-copy">
+            <p class="kicker"><i></i>Student hackathon &nbsp; / &nbsp; 2027</p>
+            <h1>VAULT<br /><em>PROTOCOL</em></h1>
+            <p class="hero-desc">
+              The bank is surrounded. The crew is inside.<br />Pick a challenge and help crack the vault.
+            </p>
+            <div class="hero-actions">
+              <a class="btn" href="challenges.html">Explore challenges</a
+              ><a class="under" href="timeline.html">View the timeline</a>
+            </div>
+            <dl class="hero-data">
+              <div>
+                <dt>Proposed dates</dt>
+                <dd>01 FEB — 07 MAR</dd>
+              </div>
+              <div>
+                <dt>Crew size</dt>
+                <dd>2–4 STUDENTS</dd>
+              </div>
+            </dl>
+          </div>
+          <figure class="hero-art">
+            <img
+              fetchpriority="high"
+              src="art/exterior.webp"
+              alt="Masked student developers with laptops outside a bank surrounded by police cars"
+            />
+            <figcaption><span class="record"></span>Exterior &nbsp;/&nbsp; National Bank</figcaption>
+          </figure>
+        </section>
+        <div class="entry-strip">
+          <a href="#lobby"><span class="mouse" aria-hidden="true"></span>Scroll to enter the bank</a
+          ><span>Exterior &nbsp; / &nbsp; Lobby &nbsp; / &nbsp; Vault</span>
+        </div>
+        <div aria-hidden="true" class="scene-start"></div>
+        <section id="lobby" class="scene">
+          <div class="scene-art">
+            <img
+              loading="lazy"
+              src="art/lobby.webp"
+              alt="Bank employee, customers and manager caught mid-motion in the bank lobby"
+            />
+          </div>
+          <div class="scene-copy">
+            <p class="kicker"><i></i>Inside the bank</p>
+            <h2>TIME STANDS STILL.</h2>
+            <p>
+              A teller catches a falling slip. A customer grips the counter. The manager is halfway
+              through the door. Scroll past them and follow the glow from the crew’s laptops.
+            </p>
+            <a class="under" href="#workstations">Find the crew</a>
+          </div>
+        </section>
+        <div aria-hidden="true" class="scene-start"></div>
+        <section id="workstations" class="scene">
+          <div class="scene-art">
+            <img
+              loading="lazy"
+              src="art/crew.webp"
+              alt="Student crews working at different laptops outside the vault"
+            />
+          </div>
+          <div class="scene-copy">
+            <p class="kicker"><i></i>The workstations</p>
+            <h2>PICK YOUR APPROACH.</h2>
+            <p>
+              One crew builds an agent to sort a scrambled message archive. Another studies the behavior
+              of a mystery machine. A third turns its signals into a visual score.
+            </p>
+            <div class="track-links">
+              <a href="challenges.html#ai">Agentic AI</a
+              ><a href="challenges.html#reverse">Reverse engineering</a
+              ><a href="challenges.html#creative">Creative coding</a>
+            </div>
+          </div>
+        </section>
+        <div aria-hidden="true" class="scene-start"></div>
+        <section id="prizes" class="scene">
+          <div class="scene-art">
+            <img
+              loading="lazy"
+              src="art/vault.webp"
+              alt="An open prize vault filled with cash, wrapped gifts and a trophy"
+            />
+          </div>
+          <div class="scene-copy">
+            <p class="kicker"><i></i>Inside the vault</p>
+            <h2>THE PRIZE ROOM.</h2>
+            <p>
+              The vault holds the cash awards and gifts for the winning crews. Prize amounts and the gift
+              lineup are awaiting organizer confirmation.
+            </p>
+            <a class="btn" href="register.html">Register your crew</a>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer>
+      <a class="brand" href="index.html">VAULT PROTOCOL</a><span>Student hackathon · 2027</span>
+      <div>
+        <a href="handbook.html">Crew handbook</a><a href="contact.html">Contact us</a
+        ><a href="register.html">Registration</a>
+      </div>
+    </footer>
+  </body>
+</html>

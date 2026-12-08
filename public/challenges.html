@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#eee5ce" />
+    <meta
+      name="description"
+      content="Vault Protocol, a heist-themed student hackathon. Explore challenges, follow the timeline and register your crew."
+    />
+    <title>Challenges | Vault Protocol</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="pages.css" />
+    <script type="module" src="interactions.mjs"></script>
+  </head>
+  <body class="page-challenges">
+    <a class="skip" href="#main">Skip to content</a>
+    <header>
+      <a class="brand" href="index.html" aria-label="Vault Protocol home"
+        ><span class="bank-icon" aria-hidden="true"><i></i></span>VAULT PROTOCOL</a
+      ><button class="menu-toggle" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="challenges.html" aria-current="page">Challenges</a
+        ><a href="timeline.html">Timeline</a><a href="sponsors.html">Sponsors</a
+        ><a href="contact.html">Contact</a>
+      </nav>
+      <a class="register-top" href="register.html">Register crew</a>
+    </header>
+    <main id="main">
+      <section class="page-head">
+        <p class="kicker"><i></i>Challenge briefs</p>
+        <h1>CHOOSE YOUR APPROACH.</h1>
+        <p>
+          Explore the three proposed tracks. Each brief includes an objective, a deliverable, and what
+          the judges will look for.
+        </p>
+      </section>
+      <div class="briefs">
+        <article class="brief" id="ai">
+          <img loading="lazy" src="art/crew.webp" alt="" />
+          <div>
+            <p class="kicker"><i></i>Agentic AI</p>
+            <h2>The dispatch desk</h2>
+            <p>
+              Design an agent that sorts a fictional archive of dispatches and builds a reliable event
+              timeline.
+            </p>
+            <dl>
+              <div>
+                <dt>Submit</dt>
+                <dd>
+                  A working demo, a timeline with source references, and a short evaluation using three
+                  deliberately ambiguous messages.
+                </dd>
+              </div>
+              <div>
+                <dt>Judging</dt>
+                <dd>Evidence quality, handling uncertainty, and clarity of the timeline.</dd>
+              </div>
+            </dl>
+            <a class="btn" href="register.html?track=ai">Register for this track</a>
+          </div>
+        </article>
+        <article class="brief" id="reverse">
+          <img loading="lazy" src="art/lobby.webp" alt="" />
+          <div>
+            <p class="kicker"><i></i>Reverse engineering</p>
+            <h2>The mystery machine</h2>
+            <p>
+              Infer the rules of an invented ticket machine from sample inputs and outputs, then model
+              its behavior.
+            </p>
+            <dl>
+              <div>
+                <dt>Submit</dt>
+                <dd>
+                  A small simulator, your hypothesis log, and examples that distinguish two competing
+                  explanations.
+                </dd>
+              </div>
+              <div>
+                <dt>Judging</dt>
+                <dd>Accuracy on unseen examples, experimental method, and clarity of explanation.</dd>
+              </div>
+            </dl>
+            <a class="btn" href="register.html?track=reverse">Register for this track</a>
+          </div>
+        </article>
+        <article class="brief" id="creative">
+          <img loading="lazy" src="art/vault.webp" alt="" />
+          <div>
+            <p class="kicker"><i></i>Creative coding</p>
+            <h2>Signal room</h2>
+            <p>
+              Translate a fictional stream of vault sensor readings into an interactive visual or musical
+              score.
+            </p>
+            <dl>
+              <div>
+                <dt>Submit</dt>
+                <dd>
+                  An accessible browser demo, a sample signal sequence, and a note explaining your visual
+                  or musical choices.
+                </dd>
+              </div>
+              <div>
+                <dt>Judging</dt>
+                <dd>Expressiveness, interaction design, and accessibility.</dd>
+              </div>
+            </dl>
+            <a class="btn" href="register.html?track=creative">Register for this track</a>
+          </div>
+        </article>
+      </div>
+    </main>
+    <footer>
+      <a class="brand" href="index.html">VAULT PROTOCOL</a><span>Student hackathon · 2027</span>
+      <div>
+        <a href="handbook.html">Crew handbook</a><a href="contact.html">Contact us</a
+        ><a href="register.html">Registration</a>
+      </div>
+    </footer>
+  </body>
+</html>
